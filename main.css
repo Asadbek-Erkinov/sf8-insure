@@ -1,0 +1,672 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Karla", sans-serif;
+}
+
+img {
+    display: block;
+}
+
+a {
+    text-decoration-line: none;
+    display: inline-block;
+}
+
+ul {
+    list-style-type: none;
+    margin-block: 0;
+    padding-left: 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 1240px;
+    min-width: 280px;
+    margin-inline: auto;
+    padding-inline: 20px;
+}
+
+/* header boshlandi  */
+
+.site-header {
+    padding-block: 24px;
+    position: relative;
+}
+
+.header-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hamburg-btn {
+    background-image: url("./img/hamburgericon.svg");
+    width: 32px;
+    height: 32px;
+    border: none;
+    background-color: transparent;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+
+.site-header-menu {
+    display: none;
+}
+
+.navbar {
+    
+}
+
+.navbar-item {
+    
+}
+
+.navbar-link {
+    
+}
+
+.view-link {
+    
+}
+
+.show-menu .hamburg-btn {
+    background-image: url("./img/closeicon.svg");
+}
+
+.show-menu {
+    overflow-y: hidden;
+}
+
+.show-menu .site-header-menu {
+    display: flex;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-image: url("./img/bgimg.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    flex-direction: column;
+    padding-top: 40px;
+    padding-bottom: 299px;
+    row-gap: 24px;
+}
+
+.navbar-list {
+    display: flex;
+    flex-direction: column;
+    row-gap: 24px;
+}
+
+.navbar-link {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 40px;
+    letter-spacing: 1.36px;
+    text-align: center;
+    color: #fff;
+    display: block;
+    margin: 0 auto;
+    width: max-content;
+}
+
+.view-link {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 40px;
+    letter-spacing: 1.36px;
+    text-align: center;
+    color: #fff;
+    border: 1.5px solid #FFFFFF;
+    min-width: 335px;
+    max-width: 350px;
+    margin-inline: auto;
+    display: block;
+}
+
+/* header tugadi  */
+
+/* hero boshlandi  */
+
+.hero {
+    background-color: #2D2641;
+    padding-bottom: 93px;
+}
+
+.hero-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.family-mobile-img {
+    width: 100%;
+}
+
+.family-desktop-img {
+    display: none;
+}
+
+.hero-texts {
+    min-width: 327px;
+    max-width: 540px;
+    margin-top: 93px;
+    margin-inline: auto;
+}
+
+.hero-title {
+    color: #fff;
+    font-family: "DM Serif Display";
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: -0.67px;
+    text-align: center;
+    margin: 0;
+}
+
+.hero-desc {
+    color: #fff;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    text-align: center;
+    margin-block: 16px 32px;
+}
+
+.hero-link {
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 1.5px;
+    text-align: center;
+    border: 1.5px solid #FFFFFF;
+    padding: 13px 28px;
+    width: max-content;
+    display: block;
+    margin-inline: auto;
+}
+
+/* hero tugadi */
+
+/* service boshlandi  */
+
+.service {
+    padding-block: 140px;
+}
+
+.service-title {
+    font-family: "DM Serif Display";
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: -0.67px;
+    text-align: center;
+    color: #2C2830;
+    margin-block: 0 80px;
+}
+
+.service-list {
+    display: flex;
+    flex-direction: column;
+    row-gap: 56px;
+}
+
+.service-item {
+    min-width: 327px;
+}
+
+.service-img {
+    margin-inline: auto;
+}
+
+.service-item-title {
+    font-family: "DM Serif Display";
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: -0.39px;
+    text-align: center;
+    color: #2C2830;
+    margin-block: 32px 16px;
+}
+
+.service-item-desc {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #837D88;
+    margin: 0;
+}
+
+/* service tugadi */
+
+/* work boshlandi  */
+
+.work {
+    margin-bottom: 140px;
+}
+
+.work-wrapper {
+    background-color: #2D2641;
+    padding: 72px 24px;
+}
+
+.title-wrapper {
+    max-width: 475px;
+    min-width: 279px;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.work-title {
+    font-family: "DM Serif Display";
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: -0.56px;
+    text-align: center;
+    color: #fff;
+    margin-block: 0 40px;
+}
+
+.work-link {
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 1.5px;
+    text-align: center;
+    color: #fff;
+    border: 1.5px solid #FFFFFF;
+    padding: 13px 28px;
+    display: block;
+    width: max-content;
+    margin-inline: auto;
+}
+
+/* work tugadi */
+
+/* footer boshlandi  */
+
+.site-footer {
+    background-color: #fafafa;
+    padding-block: 88px;
+}
+
+.footer-top {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 40px;
+}
+
+.footer-logo-link {
+    width: max-content;
+    display: block;
+    margin-inline: auto;
+    margin-bottom: 32px;
+}
+
+.social-list {
+    display: flex;
+    width: 144px;
+    justify-content: space-between;
+    align-items: center;
+    margin-inline: auto;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-direction: column;
+    padding-top: 40px;
+    row-gap: 40px;
+}
+
+.footer-box {
+    
+}
+
+.footer-title {
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 1.5px;
+    text-align: center;
+    color: #837D88;
+    margin-bottom: 36px;
+    margin-top: 0;
+}
+
+.footer-list {
+    display: flex;
+    flex-direction: column;
+    width: max-content;
+    margin-inline: auto;
+    row-gap: 16px;
+    
+}
+
+.footer-item {
+    
+}
+
+.footer-link {
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 1.5px;
+    text-align: center;
+    color: #2D2641;
+}
+
+/* footer tugadi */
+
+
+
+@media only screen and (min-width: 700px) {
+    
+    /* header boshlandi  */
+    
+    
+    .hamburg-btn {
+        display: none;
+    }
+    
+    .site-header-menu {
+        display: flex;
+        column-gap: 33px;
+        align-items: center;
+        position: static;
+    }
+    
+    .navbar-list {
+        display: flex;
+        column-gap: 25px;
+        flex-direction: row;
+        align-items: center;
+    }
+    
+    .navbar-item {
+        
+    }
+    
+    .navbar-link {
+        font-weight: 700;
+        font-size: 13px;
+        line-height: 100%;
+        letter-spacing: 1.5px;
+        text-align: center;
+        color: #837D88;
+        transition: 0.3s linear;
+    }
+    
+    .navbar-link:hover {
+        color: #2C2830;
+    }
+    
+    .view-link {
+        display: inline-block;
+        margin: 0;
+        font-weight: 700;
+        font-size: 13px;
+        line-height: 100%;
+        letter-spacing: 1.5px;
+        text-align: center;
+        border: 1.5px solid #2C2830;
+        padding: 13px 28px;
+        color: #2C2830;
+        transition: 0.3s linear;
+        min-width: 146px;
+        max-width: none;
+    }
+    
+    .view-link:hover {
+        background-color: #2C2830;
+        color: #fff;
+    }
+    
+    /* header tugadi  */
+    
+    /* hero boshlandi  */
+    
+    .family-img {
+        width: 100%;
+    }
+    
+    /* hero tugadi */
+    
+    /* work boshlandi  */
+    
+    .work-wrapper {
+        background-color: #2D2641;
+        padding: 69px 80px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+    
+    .title-wrapper {
+        max-width: 475px;
+        min-width: 279px;
+        margin-inline: 0;
+        
+    }
+    
+    .work-title {
+        font-family: "DM Serif Display";
+        font-weight: 400;
+        font-size: 56px;
+        line-height: 56px;
+        letter-spacing: -0.78px;
+        margin: 0;
+        text-align: start;
+    }
+    
+    .work-link {
+        font-weight: 700;
+        font-size: 13px;
+        line-height: 100%;
+        letter-spacing: 1.5px;
+        text-align: center;
+        color: #fff;
+        border: 1.5px solid #FFFFFF;
+        padding: 13px 28px;
+        display: inline-block;
+        width: auto;
+        margin-inline: 0;
+    }
+    
+    /* work tugadi */
+    
+    /* footer boshlandi */
+    
+    .footer-top {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+    
+    .footer-logo-link {
+        width: auto;
+        display: inline-block;
+        margin-inline: 0;
+        margin-bottom: 0;
+    }
+    
+    .social-list {
+        display: flex;
+        width: 144px;
+        justify-content: space-between;
+        align-items: center;
+        margin-inline: 0;
+    }
+    
+    .footer-bottom {
+        display: flex;
+        flex-direction: row;
+        padding-top: 40px;
+        row-gap: 0;
+        justify-content: space-between;
+    }
+    
+    .footer-box {
+        
+    }
+    
+    .footer-title {
+        font-weight: 700;
+        font-size: 13px;
+        line-height: 100%;
+        letter-spacing: 1.5px;
+        text-align: center;
+        color: #837D88;
+        margin-bottom: 36px;
+        margin-top: 0;
+    }
+    
+    .footer-list {
+        display: flex;
+        flex-direction: column;
+        width: max-content;
+        margin-inline: auto;
+        row-gap: 16px;
+        
+    }
+    
+    .footer-item {
+        
+    }
+    
+    .footer-link {
+        font-weight: 700;
+        font-size: 13px;
+        line-height: 100%;
+        letter-spacing: 1.5px;
+        text-align: center;
+        color: #2D2641;
+    }
+    
+    /* footer tugadi */
+    
+} 
+
+@media only screen and (min-width: 900px) {
+    
+    /* hero boshlandi  */
+    
+    .hero-wrapper {
+        flex-direction: row-reverse;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .family-mobile-img {
+        display: none;
+    }
+    
+    .family-desktop-img {
+        width: 400px;
+        display: block;
+    }
+    
+    .hero-texts {
+        min-width: 327px;
+        max-width: 540px;
+        margin-top: 0;
+        margin-inline: 0;
+    }
+    
+    .hero-title {
+        color: #fff;
+        font-family: "DM Serif Display";
+        font-weight: 400;
+        font-size: 48px;
+        line-height: 48px;
+        letter-spacing: -0.67px;
+        text-align: start;
+        margin: 0;
+    }
+    
+    .hero-desc {
+        color: #fff;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 26px;
+        letter-spacing: 0px;
+        text-align: start;
+        margin-block: 16px 32px;
+    }
+    
+    .hero-link {
+        color: #fff;
+        font-weight: 700;
+        font-size: 13px;
+        line-height: 100%;
+        letter-spacing: 1.5px;
+        text-align: center;
+        border: 1.5px solid #FFFFFF;
+        padding: 13px 28px;
+        width: auto;
+        display: inline-block;
+        margin-inline: 0;
+    }
+    
+    /* hero tugadi */
+    
+    
+    
+}
+
+@media only screen and (min-width: 1110px) {
+    
+    /* service boshlandi  */
+    
+    .service {
+        padding-block: 140px;
+    }
+    
+    .service-title {
+        font-family: "DM Serif Display";
+        font-weight: 400;
+        font-size: 72px;
+        line-height: 64px;
+        letter-spacing: -1px;
+        text-align: start;
+    }
+    
+    .service-list {
+        display: flex;
+        flex-direction: row;
+        row-gap: 0;
+        column-gap: 30px;
+    }
+    
+    .service-item {
+        width: 350px;
+    }
+    
+    .service-img {
+        margin-inline: 0;
+    }
+    
+    .service-item-title {
+        text-align: start;
+    }
+    
+    .service-item-desc {
+        text-align: start;
+    }
+    
+    /* service tugadi */
+    
+}
